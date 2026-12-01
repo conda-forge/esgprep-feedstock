@@ -1,5 +1,5 @@
 context:
-  version: "3.4.0"
+  version: "3.4.1"
   python_min: "3.12"
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/e/esgprep/esgprep-${{ version }}.tar.gz
-  sha256: 595b097b2a52c3160113aa631f1dc09516f537581ae471927ee8392517cb0884
+  sha256: 30ec818ec2e87f2bcc315f205ac802addaa2620a9c69c003e90cd8e684a22662
   patches:
     # Portability improvements proposed upstream:
     # https://github.com/ESGF/esgf-prepare/pull/134
